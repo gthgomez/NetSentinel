@@ -61,7 +61,7 @@ public enum QualityState
 public sealed record QualityDecision(QualityState State, QualityState Previous, bool AlertRaised, bool AlertCleared, string Reason);
 
 /// <summary>
-/// Initial Q rules from Evidence.md. Thresholds are proposed until qualification. Q never triggers a
+/// Initial Q rules. Thresholds are proposed until qualification. Q never triggers a
 /// network switch; it can only contribute to a Degraded/Congestion presentation.
 /// </summary>
 public static class QualityEvaluator

@@ -14,7 +14,7 @@ public enum ScheduleContext
 }
 
 /// <summary>
-/// Adaptive cadence from Evidence.md. Pure timing decisions; the caller owns timers and probes.
+/// Adaptive cadence. Pure timing decisions; the caller owns timers and probes.
 /// Frequencies are per effective view (never multiplied by interface count). Sleep/pause/revoked
 /// permission schedules nothing and never holds wake timers.
 /// </summary>

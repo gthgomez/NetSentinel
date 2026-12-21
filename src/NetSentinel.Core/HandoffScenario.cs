@@ -37,7 +37,7 @@ public sealed record ScenarioResult
 }
 
 /// <summary>
-/// Synthetic T34 handoff scenario described in Qualification.md. The harness only feeds typed
+/// Synthetic T34 handoff scenario. The harness only feeds typed
 /// synthetic events and a virtual clock; no sockets, adapters or actuators are involved.
 /// </summary>
 public static class HandoffScenario

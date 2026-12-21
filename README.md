@@ -20,4 +20,4 @@ The app starts without approved public probe targets. Active probes require expl
 
 Recovery actions are constrained by the policy engine. The app currently clamps resilient mode to automatic because backup switching and return executors are not qualified. Do not treat synthetic replays as field evidence.
 
-This review copy excludes a private case study. No incident measurements or owner account are represented here. Installed packaging, signing, hardware qualification, and soak evidence are not included.
+The full test suite includes a live DNS lookup for example.com through the Windows resolver. Probe fixtures also use loopback.

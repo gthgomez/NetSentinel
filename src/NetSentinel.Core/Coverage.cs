@@ -43,7 +43,7 @@ public sealed record AvailabilityReport
 }
 
 /// <summary>
-/// Availability mathematics from Evidence.md. Samples are partitioned into intervals only when they
+/// Availability mathematics. Samples are partitioned into intervals only when they
 /// are adjacent valid same-scope samples within 1.5x the scheduled interval with no gap or epoch
 /// break. Isolated failures have zero measured duration. No extrapolation across disconnects, no
 /// counterfactual savings claims.

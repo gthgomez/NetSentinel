@@ -1,7 +1,7 @@
 # Implementation status
 
-This source review copy includes the .NET 10 solution, WPF app, CLI, core diagnosis and recovery decision logic, SQLite journal, Windows observers, bounded probes, and automated tests. It excludes the private incident case study and its dedicated replay and CLI report command. The general report renderer and app report export remain.
+The Windows solution includes a WPF app, CLI, local SQLite journal, diagnosis and recovery logic, bounded probes, and automated tests. The app exports redacted support reports.
 
-The example policy has no targets or probe authorization. Synthetic handoff replays exercise decision logic without sockets or actuators. Backup switching and return executors, installed packaging, signing, and hardware/soak qualification are not established by this copy.
+The sample policy has no targets or probe authorization. Synthetic handoff replays run without sockets or actuators. Backup switching, automatic return, installation, signing, and long-running hardware checks remain unqualified.
 
-Build and test commands are in README.md. Publication review and remaining gates are in PUBLICATION-REVIEW.md.
+See [README.md](README.md) for build and test commands.
