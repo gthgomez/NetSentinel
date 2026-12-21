@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>NetSentinel.App</RootNamespace>
+    <AssemblyName>NetSentinel</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- WPF and WinForms share type names (Button, ComboBox, ...). Only TrayIcon.cs imports WinForms explicitly. -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../NetSentinel.Core/NetSentinel.Core.csproj" />
+    <ProjectReference Include="../NetSentinel.Storage/NetSentinel.Storage.csproj" />
+    <ProjectReference Include="../NetSentinel.Probes/NetSentinel.Probes.csproj" />
+    <ProjectReference Include="../NetSentinel.Windows/NetSentinel.Windows.csproj" />
+  </ItemGroup>
+</Project>

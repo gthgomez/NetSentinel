@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NetSentinel.App/NetSentinel.App.csproj" />
+    <Project Path="src/NetSentinel.Cli/NetSentinel.Cli.csproj" />
+    <Project Path="src/NetSentinel.Core/NetSentinel.Core.csproj" />
+    <Project Path="src/NetSentinel.Probes/NetSentinel.Probes.csproj" />
+    <Project Path="src/NetSentinel.Storage/NetSentinel.Storage.csproj" />
+    <Project Path="src/NetSentinel.Windows/NetSentinel.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NetSentinel.Core.Tests/NetSentinel.Core.Tests.csproj" />
+    <Project Path="tests/NetSentinel.Probes.Tests/NetSentinel.Probes.Tests.csproj" />
+    <Project Path="tests/NetSentinel.Storage.Tests/NetSentinel.Storage.Tests.csproj" />
+    <Project Path="tests/NetSentinel.Windows.Tests/NetSentinel.Windows.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>NetSentinel.Probes</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../NetSentinel.Core/NetSentinel.Core.csproj" />
+    <InternalsVisibleTo Include="NetSentinel.Probes.Tests" />
+  </ItemGroup>
+</Project>
