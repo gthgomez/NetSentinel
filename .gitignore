@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.log
+artifacts/
+out/
+TestResults/
+*.db
+*.db-wal
+*.db-shm

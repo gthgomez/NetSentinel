@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>NetSentinel.Cli</RootNamespace>
+    <AssemblyName>netsentinel</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../NetSentinel.Core/NetSentinel.Core.csproj" />
+    <ProjectReference Include="../NetSentinel.Storage/NetSentinel.Storage.csproj" />
+    <ProjectReference Include="../NetSentinel.Probes/NetSentinel.Probes.csproj" />
+    <ProjectReference Include="../NetSentinel.Windows/NetSentinel.Windows.csproj" />
+  </ItemGroup>
+</Project>

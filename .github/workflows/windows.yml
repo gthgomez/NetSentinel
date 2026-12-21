@@ -1,0 +1,49 @@
+name: Windows CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, review/baseline]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Windows Release
+    runs-on: windows-latest
+    timeout-minutes: 12
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+      DOTNET_NOLOGO: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+
+      - name: Build solution
+        run: dotnet build NetSentinel.slnx -c Release
+
+      - name: Check sample policy
+        run: |
+          $policy = Get-Content fixtures/example-policy.json -Raw | ConvertFrom-Json
+          foreach ($flag in 'probesAuthorized','wlanDetailConsent','autoReconnectOptIn','enableGatewayEcho','enableExternalEcho','integrationEnabled') {
+            if ($policy.$flag -isnot [bool] -or $policy.$flag) { throw "Expected $flag to be false" }
+          }
+          if ($policy.targets -isnot [array] -or $policy.targets.Count -ne 0) { throw 'Expected no probe targets' }
+          dotnet run --project src/NetSentinel.Cli -c Release --no-build -- validate-policy --file fixtures/example-policy.json
+
+      - name: Test solution without live DNS
+        run: >-
+          dotnet test NetSentinel.slnx -c Release --no-build
+          --filter "Category!=LiveDns"
+          --logger "console;verbosity=normal"
+          -- RunConfiguration.TreatNoTestsAsError=true

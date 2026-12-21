@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "mode": 1,
+  "probesAuthorized": false,
+  "wlanDetailConsent": false,
+  "autoReconnectOptIn": false,
+  "developmentPreset": true,
+  "nonUrgentGraceSeconds": 90,
+  "workHoldDefaultMinutes": 30,
+  "reconnectCooldownMinutes": 15,
+  "handoffCooldownMinutes": 30,
+  "transactionDeadlineSeconds": 60,
+  "returnNoticeSeconds": 30,
+  "backupDwellSeconds": 300,
+  "primaryCheckIntervalSeconds": 60,
+  "launchAtSignIn": false,
+  "notificationsEnabled": true,
+  "integrationEnabled": false,
+  "enableGatewayEcho": false,
+  "enableExternalEcho": false,
+  "vpnRequired": false,
+  "pathCostOverrides": {},
+  "targets": [],
+  "enrolledPrimaries": [],
+  "enrolledBackups": [],
+  "budgets": {
+    "healthyAcBytesPerDay": 33554432,
+    "batteryBytesPerDay": 12582912,
+    "meteredBytesPerDay": 4194304,
+    "reserveFraction": 0.2,
+    "slowCadenceFraction": 0.8,
+    "estimatedHttpsBytes": 8192,
+    "estimatedDnsBytes": 512,
+    "estimatedEchoBytes": 256
+  },
+  "retention": {
+    "rawHours": 24,
+    "incidentDetailDays": 30,
+    "minuteBinsDays": 7,
+    "hourlyBinsDays": 90,
+    "summariesDays": 365
+  },
+  "metered": {
+    "defaultAllowanceMiB": 100,
+    "defaultConfirmationMinutes": 15,
+    "warnPercentages": [
+      50,
+      80,
+      100
+    ],
+    "strictCap": true,
+    "allowUnattendedMeteredJoins": false
+  }
+}

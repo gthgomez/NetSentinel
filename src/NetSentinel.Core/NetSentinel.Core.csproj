@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>NetSentinel.Core</RootNamespace>
+    <AssemblyName>NetSentinel.Core</AssemblyName>
+  </PropertyGroup>
+</Project>
