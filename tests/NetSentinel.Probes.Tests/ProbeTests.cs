@@ -262,6 +262,7 @@ public class ProbeTests
     }
 
     [Fact]
+    [Trait("Category", "LiveDns")]
     public async Task WindowsDnsResolver_LiveQuery_CompletesOrTimesOutWithoutCrash()
     {
         using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(4));
